@@ -25,7 +25,6 @@ Extras (can be switched on and off)
 Good to know
 - Purely visual and only on your side, other players do not see the effects
 - Inactive during stealth, so bodies stay where they are
-- Menu in English and German
 
 Requirement
 - SuperBLT
