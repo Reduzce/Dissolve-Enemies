@@ -1,0 +1,114 @@
+<effect force_synch="false">
+	<atom name="halo" min_size="1" max_size="1" lifetime="2.4" random_start_time="false" start_time="0" preroll="0" inherit_velocity_multiplier="0" fade_in_start="-1" fade_in_length="0" fade_out_start="-1" spawn_cull_policy="initialize" cull_policy="kill" cull_gracetime="0.5" max_particle_radius="-1" soundbank="" cue="" ambient="false" grab_relative="effect" grab_pos="0 0 0" grab_radius="200" grab_backfacing="false" timeline="">
+		<initializerstack>
+			<boxrandomposition relative="world" min="-2 -2 -2" max="2 2 2"/>
+			<boxrandomvelocity relative="world" min="-3 -3 78" max="3 3 86"/>
+		</initializerstack>
+		<simulatorstack>
+			<scaledvelocityintegrator channel="world" per_particle_age="false">
+				<scale_keys loop="false">
+					<key t="0" v="0"/>
+					<key t="0.25" v="0.1"/>
+					<key t="0.9" v="1"/>
+					<key t="2.4" v="1.5"/>
+				</scale_keys>
+			</scaledvelocityintegrator>
+		</simulatorstack>
+		<visualizerstack>
+			<billboard texture="effects/dissolve_enemies/glow_df" intensity="identity" billboard_type="camera_facing" rotation_channel="world_rotation" blend_mode="premultiplied" render_template="effect_op_glow" origo="0.5 0.5" per_particle_age="false" size_input="keys" color_input="keys" opacity_input="keys" rotation_input="constant" rotation="0" rotation_axis="0 0 1" uv_size="1 1" uv_offset_input="constant" uv_offset="0 0">
+				<size_keys loop="false">
+					<key t="0" v="55 55"/>
+					<key t="0.12" v="70 70"/>
+					<key t="1.2" v="62 62"/>
+					<key t="2.4" v="40 40"/>
+				</size_keys>
+				<color_keys loop="false">
+					<key t="0" v="110 45 200"/>
+					<key t="1.2" v="110 45 200"/>
+					<key t="2.4" v="0 0 0"/>
+				</color_keys>
+				<opacity_keys loop="false">
+					<key t="0" v="230"/>
+					<key t="0.1" v="255"/>
+					<key t="1.2" v="190"/>
+					<key t="2.4" v="0"/>
+				</opacity_keys>
+			</billboard>
+		</visualizerstack>
+	</atom>
+	<atom name="core" min_size="3" max_size="3" lifetime="2.4" random_start_time="false" start_time="0" preroll="0" inherit_velocity_multiplier="0" fade_in_start="-1" fade_in_length="0" fade_out_start="-1" spawn_cull_policy="initialize" cull_policy="kill" cull_gracetime="0.5" max_particle_radius="-1" soundbank="" cue="" ambient="false" grab_relative="effect" grab_pos="0 0 0" grab_radius="200" grab_backfacing="false" timeline="">
+		<initializerstack>
+			<boxrandomposition relative="world" min="-6 -6 -6" max="6 6 6"/>
+			<boxrandomvelocity relative="world" min="-5 -5 76" max="5 5 88"/>
+		</initializerstack>
+		<simulatorstack>
+			<scaledvelocityintegrator channel="world" per_particle_age="false">
+				<scale_keys loop="false">
+					<key t="0" v="0"/>
+					<key t="0.25" v="0.1"/>
+					<key t="0.9" v="1"/>
+					<key t="2.4" v="1.5"/>
+				</scale_keys>
+			</scaledvelocityintegrator>
+		</simulatorstack>
+		<visualizerstack>
+			<billboard texture="effects/dissolve_enemies/glow_df" intensity="identity" billboard_type="camera_facing" rotation_channel="world_rotation" blend_mode="premultiplied" render_template="effect_op_glow" origo="0.5 0.5" per_particle_age="false" size_input="keys" color_input="keys" opacity_input="keys" rotation_input="constant" rotation="0" rotation_axis="0 0 1" uv_size="1 1" uv_offset_input="constant" uv_offset="0 0">
+				<size_keys loop="false">
+					<key t="0" v="28 28"/>
+					<key t="0.1" v="38 38"/>
+					<key t="1.2" v="32 32"/>
+					<key t="2.4" v="14 14"/>
+				</size_keys>
+				<color_keys loop="false">
+					<key t="0" v="255 235 255"/>
+					<key t="0.6" v="255 225 255"/>
+					<key t="1.4" v="200 120 255"/>
+					<key t="2.4" v="0 0 0"/>
+				</color_keys>
+				<opacity_keys loop="false">
+					<key t="0" v="230"/>
+					<key t="0.08" v="255"/>
+					<key t="1.1" v="170"/>
+					<key t="2.4" v="0"/>
+				</opacity_keys>
+			</billboard>
+		</visualizerstack>
+	</atom>
+	<atom name="motes" min_size="2" max_size="2" lifetime="2.4" random_start_time="false" start_time="0" preroll="0" inherit_velocity_multiplier="0" fade_in_start="-1" fade_in_length="0" fade_out_start="-1" spawn_cull_policy="initialize" cull_policy="kill" cull_gracetime="0.5" max_particle_radius="20" soundbank="" cue="" ambient="false" grab_relative="effect" grab_pos="0 0 0" grab_radius="200" grab_backfacing="false" timeline="">
+		<initializerstack>
+			<boxrandomposition relative="world" min="-9 -9 -9" max="9 9 9"/>
+			<boxrandomvelocity relative="world" min="-14 -14 20" max="14 14 60"/>
+			<boxrandomsize min="5 5" max="11 11"/>
+		</initializerstack>
+		<simulatorstack>
+			<scaledvelocityintegrator channel="world" per_particle_age="false">
+				<scale_keys loop="false">
+					<key t="0" v="0"/>
+					<key t="0.25" v="0.1"/>
+					<key t="0.9" v="1"/>
+					<key t="2.4" v="1.5"/>
+				</scale_keys>
+			</scaledvelocityintegrator>
+		</simulatorstack>
+		<visualizerstack>
+			<billboard texture="effects/dissolve_enemies/glow_df" intensity="identity" billboard_type="camera_facing" rotation_channel="world_rotation" blend_mode="premultiplied" render_template="effect_op_glow" origo="0.5 0.5" per_particle_age="false" size_input="scaled_channel" color_input="keys" opacity_input="keys" rotation_input="constant" rotation="0" rotation_axis="0 0 1" uv_size="1 1" uv_offset_input="constant" uv_offset="0 0">
+				<size_scale_keys loop="false">
+					<key t="0" v="0.3 0.3"/>
+					<key t="0.8" v="1 1"/>
+					<key t="2.4" v="0.2 0.2"/>
+				</size_scale_keys>
+				<color_keys loop="false">
+					<key t="0" v="235 190 255"/>
+					<key t="1" v="200 120 255"/>
+					<key t="2.4" v="0 0 0"/>
+				</color_keys>
+				<opacity_keys loop="false">
+					<key t="0" v="0"/>
+					<key t="0.5" v="220"/>
+					<key t="1.4" v="200"/>
+					<key t="2.4" v="0"/>
+				</opacity_keys>
+			</billboard>
+		</visualizerstack>
+	</atom>
+</effect>

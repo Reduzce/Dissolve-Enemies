@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<mod>
+	<assets>
+		<file name="effects/dissolve_enemies/glow_df.texture" path="assets/glow_df.texture" load="startup"/>
+		<file name="effects/dissolve_enemies/body_glow.effect" path="assets/body_glow.effect" load="startup"/>
+		<file name="effects/dissolve_enemies/body_soul.effect" path="assets/body_soul.effect" load="startup"/>
+		<file name="effects/dissolve_enemies/body_hold.effect" path="assets/body_hold.effect" load="startup"/>
+		<file name="effects/dissolve_enemies/body_sparks.effect" path="assets/body_sparks.effect" load="startup"/>
+		<file name="effects/dissolve_enemies/body_burst.effect" path="assets/body_burst.effect" load="startup"/>
+		<file name="effects/dissolve_enemies/body_sink.effect" path="assets/body_sink.effect" load="startup"/>
+	</assets>
+</mod>
